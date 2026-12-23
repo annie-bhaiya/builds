@@ -8,6 +8,6 @@ Use the main site's paper texture, Anton headlines, italic Instrument Serif, Arc
 
 ## Acceptance checks
 
-Open `/docyard` locally and `/build/docyard/` in production. Check the section menu, reading progress, responsive table, full-size screenshots and All builds link. Confirm the draft pages are absent from `dist/`.
+Open `/docyard` locally and `/builds/docyard/` in production. Check the section menu, reading progress, responsive table, full-size screenshots and All builds link. Confirm the draft pages are absent from `dist/`.
 
 Test at 360px and 1440px in both themes. Reload after toggling and check the accessible label describes the next action.
