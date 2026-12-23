@@ -2,7 +2,7 @@
 interface Props { title: string; items: string[][]; flow?: boolean }
 const { title,items,flow=false }=Astro.props;
 ---
-<figure class="reveal">
+<figure>
   <figcaption class="mono"><i class="stripes"></i>{title}</figcaption>
   <dl>
     {items.map(([label,desc],i)=><div>
